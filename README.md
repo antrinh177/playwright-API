@@ -2,19 +2,24 @@
 
 A Playwright Test learning project for REST API testing in TypeScript. The suite exercises CRUD operations, authentication, request and response validation, JSON structure checks, response headers, and API-to-UI verification against public demo applications.
 
-## Technology
+## Technologies
 
-- Playwright Test
-- TypeScript
-- Node.js
-- Restful Booker API
-- Demoblaze API and website
+- [Playwright Test](https://playwright.dev/)
+- [TypeScript](https://www.typescriptlang.org/)
+- [Node.js](https://nodejs.org/)
+- [Restful Booker](https://restful-booker.herokuapp.com/)
+- [Demoblaze](https://www.demoblaze.com/)
 
 ## Project Structure
 
 ```text
 .
 ├── tests/
+│   ├── APIKeyAuth.spec.ts
+│   ├── BasicAuth.spec.ts
+│   ├── OAuth20.spec.ts
+│   ├── bearerTokenAuth.spec.ts
+│   ├── PromiseChaining.spec.ts
 │   ├── APITestingGet.spec.ts
 │   ├── APITestingPost.spec.ts
 │   ├── APITestingPut.spec.ts
@@ -28,6 +33,7 @@ A Playwright Test learning project for REST API testing in TypeScript. The suite
 │   ├── apidata.json
 │   └── jsonStructureValidationData.ts
 ├── playwright.config.ts
+├── tsconfig.json
 └── package.json
 ```
 
@@ -39,7 +45,8 @@ A Playwright Test learning project for REST API testing in TypeScript. The suite
 - JSON response bodies and nested object matching
 - JSON structure and value type validation
 - JSON request payloads loaded from external test data
-- Basic authentication and cookie-based token authentication
+- Basic authentication, API key authentication, bearer token authentication, and OAuth access-token generation
+- Promise chaining with `then`, `catch`, and `finally`
 - Response header validation
 - API response verification in a browser UI
 
